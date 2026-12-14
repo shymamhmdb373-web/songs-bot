@@ -1,7 +1,7 @@
 import telebot, os, time
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-bot = telebot.TeleBot("9237366848:AAGnp41lHIkGsbsRhODPcYBVVbSMGP0VIlo")
+bot = telebot.TeleBot(os.environ.get("BOT_TOKEN"))
 
 FOLDER = "songs"
 files = os.listdir(FOLDER)
